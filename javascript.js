@@ -8,3 +8,11 @@ if (H) {
 } else {
     console.log("vous êtes ine femme");
 }
+switch (key) {
+    case value:
+        
+        break;
+
+    default:
+        break;
+}
